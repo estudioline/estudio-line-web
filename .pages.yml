@@ -1,0 +1,108 @@
+# Panel de administración de Estudio Line (Pages CMS — app.pagescms.org)
+
+media:
+  input: img
+  output: /img
+  extensions: [jpg, jpeg, png, webp]
+
+settings:
+  content:
+    merge: true
+
+content:
+  - name: obras
+    label: Obras
+    type: file
+    path: content/obras.json
+    format: json
+    fields:
+      - name: obras
+        label: Obras
+        type: object
+        list: true
+        description: El orden de esta lista es el orden en que aparecen en el sitio.
+        fields:
+          - name: nombre
+            label: Nombre de la obra
+            type: string
+            required: true
+          - name: categoria
+            label: Categoría
+            type: select
+            required: true
+            options:
+              values:
+                - { value: residencial, label: Residencial }
+                - { value: comercial, label: Comercial }
+                - { value: corporativo, label: Corporativo }
+                - { value: construccion, label: Construcción }
+          - name: ubicacion
+            label: Ubicación
+            type: string
+            description: "Ejemplo: Caballito, CABA"
+          - name: finalizacion
+            label: Año de finalización
+            type: string
+            description: "Ejemplo: 2025"
+          - name: m2
+            label: Superficie (m²)
+            type: number
+          - name: alcance
+            label: Alcance
+            type: select
+            options:
+              values:
+                - { value: "Proyecto", label: "Proyecto" }
+                - { value: "Proyecto y Dirección", label: "Proyecto y Dirección" }
+          - name: portada
+            label: Foto de portada (la que se ve en el listado)
+            type: image
+            options:
+              path: img/obras
+          - name: fotos
+            label: Fotos de la obra (en el orden en que se muestran)
+            type: image
+            options:
+              path: img/obras
+              multiple: true
+
+  - name: sitio
+    label: Portada y contacto
+    type: file
+    path: content/sitio.json
+    format: json
+    fields:
+      - name: portada
+        label: Fotos de la portada
+        type: object
+        list: true
+        description: Van rotando a pantalla completa en la página principal.
+        fields:
+          - name: foto
+            label: Foto (horizontal, para computadora)
+            type: image
+            required: true
+            options:
+              path: img/home
+          - name: celular
+            label: Foto vertical para celular (opcional)
+            type: image
+            options:
+              path: img/home
+          - name: descripcion
+            label: Descripción breve (para lectores de pantalla y Google)
+            type: string
+      - name: whatsapp
+        label: Números de WhatsApp
+        type: string
+        list: true
+        description: "Con código de país, por ejemplo: +54 9 11 6705 4632"
+      - name: email
+        label: Email
+        type: string
+      - name: direccion
+        label: Dirección del estudio
+        type: string
+      - name: instagram
+        label: Usuario de Instagram (sin @)
+        type: string
