@@ -233,7 +233,7 @@ body:not(.is-home) .dropdown-menu {
 .galeria {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  grid-auto-rows: 22vw;
+  grid-auto-rows: 15vw; /* más bajas, como Estudio Ripani */
   gap: var(--gap);
 }
 .g-big  { grid-column: span 2; grid-row: span 2; }
@@ -392,7 +392,7 @@ body:not(.is-home) .dropdown-menu {
   .obra-info { grid-template-columns: repeat(3, 1fr); row-gap: 18px; }
   .obra-info h1 { grid-column: 1 / -1; }
   /* En 2 columnas: la foto grande ocupa todo el ancho; "dense" rellena huecos */
-  .galeria { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 44vw; grid-auto-flow: dense; }
+  .galeria { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 30vw; grid-auto-flow: dense; }
   /* Áreas de toque cómodas (mínimo ~44 px) */
   .nav-link { min-height: 44px; }
 
