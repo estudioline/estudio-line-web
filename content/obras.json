@@ -5,10 +5,13 @@
       "categoria": "residencial",
       "ubicacion": "Caballito, CABA",
       "finalizacion": "2025",
-      "m2": 85,
+      "m2": 90,
       "alcance": "Proyecto y Dirección",
       "portada": "/img/home/living.jpg",
-      "fotos": ["/img/home/living.jpg", "/img/home/cocina.jpg"]
+      "fotos": [
+        "/img/home/living.jpg",
+        "/img/home/cocina.jpg"
+      ]
     },
     {
       "nombre": "Obra residencial 02",
@@ -18,7 +21,10 @@
       "m2": 110,
       "alcance": "Proyecto y Dirección",
       "portada": "/img/home/cocina.jpg",
-      "fotos": ["/img/home/cocina.jpg", "/img/home/living.jpg"]
+      "fotos": [
+        "/img/home/cocina.jpg",
+        "/img/home/living.jpg"
+      ]
     },
     {
       "nombre": "Obra residencial 03",
