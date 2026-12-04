@@ -1,0 +1,74 @@
+{
+  "obras": [
+    {
+      "nombre": "Obra residencial 01",
+      "categoria": "residencial",
+      "ubicacion": "Caballito, CABA",
+      "finalizacion": "2025",
+      "m2": 85,
+      "alcance": "Proyecto y Dirección",
+      "portada": "/img/home/living.jpg",
+      "fotos": ["/img/home/living.jpg", "/img/home/cocina.jpg"]
+    },
+    {
+      "nombre": "Obra residencial 02",
+      "categoria": "residencial",
+      "ubicacion": "Flores, CABA",
+      "finalizacion": "2025",
+      "m2": 110,
+      "alcance": "Proyecto y Dirección",
+      "portada": "/img/home/cocina.jpg",
+      "fotos": ["/img/home/cocina.jpg", "/img/home/living.jpg"]
+    },
+    {
+      "nombre": "Obra residencial 03",
+      "categoria": "residencial",
+      "ubicacion": "Palermo, CABA",
+      "finalizacion": "2024",
+      "m2": 64,
+      "alcance": "Proyecto",
+      "portada": "",
+      "fotos": []
+    },
+    {
+      "nombre": "Local de indumentaria 01",
+      "categoria": "comercial",
+      "ubicacion": "Flores, CABA",
+      "finalizacion": "2024",
+      "m2": 120,
+      "alcance": "Proyecto y Dirección",
+      "portada": "",
+      "fotos": []
+    },
+    {
+      "nombre": "Cafetería 01",
+      "categoria": "comercial",
+      "ubicacion": "Caballito, CABA",
+      "finalizacion": "2024",
+      "m2": 70,
+      "alcance": "Proyecto y Dirección",
+      "portada": "",
+      "fotos": []
+    },
+    {
+      "nombre": "Oficina 01",
+      "categoria": "corporativo",
+      "ubicacion": "Microcentro, CABA",
+      "finalizacion": "2025",
+      "m2": 150,
+      "alcance": "Proyecto",
+      "portada": "",
+      "fotos": []
+    },
+    {
+      "nombre": "Depósito 3 pisos",
+      "categoria": "construccion",
+      "ubicacion": "CABA",
+      "finalizacion": "2024",
+      "m2": 450,
+      "alcance": "Proyecto y Dirección",
+      "portada": "",
+      "fotos": []
+    }
+  ]
+}

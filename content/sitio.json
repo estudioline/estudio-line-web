@@ -1,0 +1,10 @@
+{
+  "portada": [
+    { "foto": "/img/home/living.jpg", "celular": "", "descripcion": "Living con sillones grises y mesa de mármol" },
+    { "foto": "/img/home/cocina.jpg", "celular": "", "descripcion": "Cocina blanca con isla de granito negro" }
+  ],
+  "whatsapp": ["+54 9 11 6705 4632", "+54 9 11 6705 2471"],
+  "email": "estudioline.info@gmail.com",
+  "direccion": "Av. Gaona 3707, Piso 6A, CABA",
+  "instagram": "estudio_line"
+}
