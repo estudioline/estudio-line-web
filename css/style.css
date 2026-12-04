@@ -172,11 +172,11 @@ body:not(.is-home) .dropdown-menu {
 .grid-obras {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: var(--gap);
+  gap: 4px;
 }
 .card {
   position: relative;
-  aspect-ratio: 1.17;
+  aspect-ratio: 1.95; /* apaisada, como Estudio Ripani */
   overflow: hidden;
   background: #eee;
 }
@@ -387,6 +387,7 @@ body:not(.is-home) .dropdown-menu {
   :root { --bar: 76px; }
   .logo img { height: 32px; }
   .grid-obras { grid-template-columns: repeat(2, 1fr); }
+  .card { aspect-ratio: 1.5; }
   .card-title { font-size: 17px; }
   .obra-info { grid-template-columns: repeat(3, 1fr); row-gap: 18px; }
   .obra-info h1 { grid-column: 1 / -1; }
@@ -444,6 +445,7 @@ body:not(.is-home) .dropdown-menu {
 }
 @media (max-width: 560px) {
   .grid-obras { grid-template-columns: 1fr; }
+  .card { aspect-ratio: 1.6; }
   .site-footer, .is-home .site-footer { height: 60px; }
   .page { padding-bottom: 70px; }
   .hero-dots { bottom: 66px; }
